@@ -1,14 +1,10 @@
 # Chengyi Wu
 
 **AI Infrastructure Engineer**  
-
-Building **large-scale AI infrastructure** for systems that train, reason, and improve themselves — from GPU clusters and distributed training to post-training and Agentic RL.
-
 [![GitHub](https://img.shields.io/badge/GitHub-dafu--wu-181717?style=flat-square&logo=github)](https://github.com/dafu-wu)
 ![AI Infrastructure](https://img.shields.io/badge/AI-Infrastructure-blue?style=flat-square)
 ![Distributed Training](https://img.shields.io/badge/Distributed-Training-orange?style=flat-square)
 ![Agentic RL](https://img.shields.io/badge/Agentic-RL-purple?style=flat-square)
-
 <img width="38%" align="right" alt="AI Infrastructure" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
 I designed a **multi-cluster, multi-tenant scheduler** that lets research teams share five GPU clusters. Now I’m building a **post-training platform** to make training recipes just as easy to share.  [Volcano Reviewer](https://github.com/volcano-sh/volcano/blob/master/pkg/scheduler/plugins/OWNERS)
