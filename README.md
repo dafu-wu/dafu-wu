@@ -1,10 +1,10 @@
 # Chengyi Wu
 
-**AI Infrastructure Engineer** · [Volcano Reviewer](https://github.com/volcano-sh/volcano/blob/master/pkg/scheduler/plugins/OWNERS)
+**AI Infrastructure Engineer** 
 
 <img width="38%" align="right" alt="AI Infrastructure" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
-I designed a **multi-cluster, multi-tenant scheduler** that lets research teams share five GPU clusters. Now I’m building a **post-training platform** to make training recipes just as easy to share.
+I designed a **multi-cluster, multi-tenant scheduler** that lets research teams share five GPU clusters. Now I’m building a **post-training platform** to make training recipes just as easy to share. · [Volcano Reviewer](https://github.com/volcano-sh/volcano/blob/master/pkg/scheduler/plugins/OWNERS)
 
 When designing the Python API, I ask whether another team can adapt a recipe to their own data and GPUs, run the experiment, and evaluate the result without help from the original authors.
 
